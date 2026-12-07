@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="日常英语 1000 句：中英对照、按场景分类，点击任意单词即可单独发音，支持整句朗读、慢速跟读、搜索与学习进度。"
+    />
+    <meta name="theme-color" content="#f5efe3" />
+    <title>日常英语 1000 句 · 点词发音</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%231f2f29'/%3E%3Cpath d='M20 22h24M20 32h18M20 42h12' stroke='%23f4c95d' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='43' r='5' fill='%23dd6741'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#library">跳到句子库</a>
+
+    <svg class="svg-sprite" aria-hidden="true">
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.4" />
+        <path d="m15.6 15.6 4.4 4.4" />
+      </symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24">
+        <path d="M4.5 9.5v5h3.2l4.1 3.4V6.1L7.7 9.5H4.5Z" />
+        <path d="M15.4 9.1a4 4 0 0 1 0 5.8M18.1 6.4a7.7 7.7 0 0 1 0 11.2" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="m9 6.4 8.2 5.6L9 17.6V6.4Z" />
+      </symbol>
+      <symbol id="i-stop" viewBox="0 0 24 24">
+        <rect x="7" y="7" width="10" height="10" rx="1.6" />
+      </symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24">
+        <path d="M12 19.8s-7.1-4.2-8.2-9.1C3 7.4 5 5.2 7.7 5.2c1.8 0 3.1 1 4.3 2.5 1.2-1.5 2.5-2.5 4.3-2.5 2.7 0 4.7 2.2 3.9 5.5-1.1 4.9-8.2 9.1-8.2 9.1Z" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5.5 12.6 4.2 4.1 8.8-9.2" />
+      </symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3.1" />
+        <path d="M12 3.4v2.3M12 18.3v2.3M3.4 12h2.3M18.3 12h2.3M5.9 5.9l1.6 1.6M16.5 16.5l1.6 1.6M18.1 5.9l-1.6 1.6M7.5 16.5l-1.6 1.6" />
+      </symbol>
+      <symbol id="i-shuffle" viewBox="0 0 24 24">
+        <path d="M4 7h3.2c4.7 0 4.9 10 9.6 10H20M17 4l3 3-3 3M4 17h3.2c1.4 0 2.6-.9 3.7-2.1M17 14l3 3-3 3" />
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24">
+        <path d="M3.5 12S6.8 6.8 12 6.8 20.5 12 20.5 12 17.2 17.2 12 17.2 3.5 12 3.5 12Z" />
+        <circle cx="12" cy="12" r="2.6" />
+      </symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24">
+        <path d="M4 4 20 20M9.9 7.2c.7-.3 1.4-.4 2.1-.4 5.2 0 8.5 5.2 8.5 5.2a14.7 14.7 0 0 1-3.1 3.6M6.3 8.7A14.4 14.4 0 0 0 3.5 12S6.8 17.2 12 17.2c1 0 1.9-.2 2.8-.5" />
+        <path d="M10.1 10.2a2.6 2.6 0 0 0 3.7 3.6" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6.5 6.5 11 11M17.5 6.5l-11 11" />
+      </symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24">
+        <path d="M19 12H5M11 6l-6 6 6 6" />
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8.5" y="8.5" width="10.5" height="10.5" rx="2" />
+        <path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5" />
+      </symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24">
+        <path d="M4 7h7M15 7h5M4 17h5M13 17h7" />
+        <circle cx="13" cy="7" r="2" />
+        <circle cx="11" cy="17" r="2" />
+      </symbol>
+    </svg>
+
+    <header class="site-header" id="siteHeader">
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="日常英语 1000 句首页">
+          <span class="brand-stamp" aria-hidden="true">1000</span>
+          <span class="brand-copy">
+            <strong>日常英语</strong>
+            <small>DAILY ENGLISH</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="主导航">
+          <a href="#library">句子库</a>
+          <a href="#how">怎么学</a>
+          <a href="#library" id="navProgress">学习进度</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="header-search" id="headerSearch" type="button" aria-label="搜索句子">
+            <svg class="icon" aria-hidden="true"><use href="#i-search" /></svg>
+            <span>搜索</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <button class="header-settings" id="settingsButton" type="button" aria-label="打开发音设置">
+            <svg class="icon" aria-hidden="true"><use href="#i-sliders" /></svg>
+            <span>发音</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero shell" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            EVERYDAY ENGLISH · 1000 SENTENCES
+          </p>
+
+          <h1 id="heroTitle">
+            把日子，<br />
+            <span class="hero-accent">说成英语。</span>
+          </h1>
+
+          <p class="hero-lead">
+            1000 句高频日常英语，按真实场景整理。中英对照，每句话里的
+            <strong>每个单词都能单独点读</strong>，整句也能慢速跟读。
+          </p>
+
+          <form class="hero-search" id="heroSearchForm" role="search" autocomplete="off">
+            <svg class="icon search-icon" aria-hidden="true"><use href="#i-search" /></svg>
+            <label class="sr-only" for="heroSearchInput">搜索英文、中文或场景</label>
+            <input
+              id="heroSearchInput"
+              type="search"
+              placeholder="搜索英文、中文或关键词，例如「咖啡」「airport」…"
+              spellcheck="false"
+            />
+            <button class="search-submit" type="submit">
+              查找
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+            </button>
+          </form>
+
+          <div class="quick-row" aria-label="热门搜索">
+            <span class="quick-label">试试</span>
+            <button class="quick-chip" type="button" data-category="food">点餐</button>
+            <button class="quick-chip" type="button" data-category="travel">问路</button>
+            <button class="quick-chip" type="button" data-category="health">看医生</button>
+            <button class="quick-chip" type="button" data-category="work">面试</button>
+            <button class="quick-chip" type="button" data-category="practical">租房</button>
+            <button class="quick-chip" type="button" data-query="天气">天气</button>
+          </div>
+
+          <dl class="hero-stats">
+            <div>
+              <dt>句子</dt>
+              <dd>1000</dd>
+            </div>
+            <div>
+              <dt>生活场景</dt>
+              <dd>10</dd>
+            </div>
+            <div>
+              <dt>单词发音</dt>
+              <dd>点读</dd>
+            </div>
+            <div>
+              <dt>使用方式</dt>
+              <dd>离线</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-visual" aria-label="今日句子，点击单词试听">
+          <div class="paper-stack paper-stack-back" aria-hidden="true"></div>
+          <div class="paper-stack paper-stack-mid" aria-hidden="true"></div>
+
+          <article class="daily-card">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="daily-card-top">
+              <span class="daily-label">TODAY'S LINE</span>
+              <span class="daily-number" id="heroNumber">001</span>
+            </div>
+
+            <p class="daily-en" id="heroEnglish" lang="en"></p>
+            <p class="daily-zh" id="heroChinese" lang="zh-CN"></p>
+
+            <div class="daily-actions">
+              <button class="daily-play" id="heroPlay" type="button">
+                <svg class="icon" aria-hidden="true"><use href="#i-play" /></svg>
+                播放整句
+              </button>
+              <button class="daily-shuffle" id="heroShuffle" type="button">
+                <svg class="icon" aria-hidden="true"><use href="#i-shuffle" /></svg>
+                换一句
+              </button>
+            </div>
+
+            <p class="daily-tip">
+              <span class="tip-dot" aria-hidden="true"></span>
+              点击任意单词，单独听发音
+            </p>
+          </article>
+        </aside>
+      </section>
+
+      <section class="how-strip" id="how" aria-labelledby="howTitle">
+        <div class="shell how-inner">
+          <h2 class="how-title" id="howTitle">三个动作，<span>把句子学成自己的。</span></h2>
+          <ol class="how-list">
+            <li>
+              <span class="how-index">01</span>
+              <div>
+                <strong>点单词</strong>
+                <small>听清单词的发音和重音</small>
+              </div>
+            </li>
+            <li>
+              <span class="how-index">02</span>
+              <div>
+                <strong>听整句</strong>
+                <small>用正常语速和慢速各跟读一遍</small>
+              </div>
+            </li>
+            <li>
+              <span class="how-index">03</span>
+              <div>
+                <strong>点掌握</strong>
+                <small>进度存在本机，下次接着学</small>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="library" id="library" aria-labelledby="libraryTitle">
+        <div class="shell">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="section-kicker">THE SENTENCE LIBRARY</p>
+              <h2 id="libraryTitle">从今天要用的一句开始</h2>
+              <p class="section-desc">
+                十个生活场景，从寒暄到应急。搜索中英文、筛选场景，或者只看还没掌握的句子。
+              </p>
+            </div>
+
+            <div class="progress-card" id="progressCard" aria-label="学习进度">
+              <div class="progress-top">
+                <span>学习进度</span>
+                <span class="progress-percent" id="progressPercent">0%</span>
+              </div>
+              <div class="progress-number">
+                <strong id="masteredCount">0</strong>
+                <span>/ 1000 句</span>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <i id="progressBar"></i>
+              </div>
+              <div class="progress-foot">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-heart" /></svg> 收藏 <b id="favoriteCount">0</b></span>
+                <span id="progressHint">每天 10 句，100 天走完</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="library-frame">
+            <div class="library-toolbar">
+              <form class="library-search" id="librarySearchForm" role="search" autocomplete="off">
+                <svg class="icon" aria-hidden="true"><use href="#i-search" /></svg>
+                <label class="sr-only" for="librarySearchInput">在句子库中搜索</label>
+                <input
+                  id="librarySearchInput"
+                  type="search"
+                  placeholder="搜索句子、翻译或关键词…"
+                  spellcheck="false"
+                />
+                <button class="clear-search" id="clearSearch" type="button" aria-label="清空搜索" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+                </button>
+                <kbd>/</kbd>
+              </form>
+
+              <div class="status-filter" id="statusFilter" role="group" aria-label="按学习状态筛选">
+                <button type="button" data-filter="all" aria-pressed="true">全部</button>
+                <button type="button" data-filter="learning" aria-pressed="false">未掌握</button>
+                <button type="button" data-filter="mastered" aria-pressed="false">已掌握</button>
+                <button type="button" data-filter="favorites" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-heart" /></svg>
+                  收藏
+                </button>
+              </div>
+            </div>
+
+            <div class="category-rail">
+              <div class="category-tabs" id="categoryTabs" role="group" aria-label="按场景筛选"></div>
+            </div>
+
+            <div class="result-bar">
+              <p id="resultSummary" role="status" aria-live="polite">正在装入 1000 句…</p>
+              <div class="result-tools">
+                <button class="text-toggle" id="hideChineseToggle" type="button" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-eye-off" /></svg>
+                  <span>隐藏中文</span>
+                </button>
+                <span class="result-divider" aria-hidden="true"></span>
+                <span class="page-size-note" id="pageSizeNote">每页 20 句</span>
+              </div>
+            </div>
+
+            <div class="sentence-grid" id="sentenceGrid"></div>
+
+            <nav class="pagination" id="pagination" aria-label="句子分页"></nav>
+          </div>
+
+          <p class="library-footnote">
+            <svg class="icon" aria-hidden="true"><use href="#i-volume" /></svg>
+            发音由浏览器和系统语音引擎提供；页面本身可离线打开，部分音色可能需要联网。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div class="footer-brand">
+          <span class="brand-stamp brand-stamp-small" aria-hidden="true">1000</span>
+          <div>
+            <strong>日常英语 1000 句</strong>
+            <p>把复杂的日常，拆成一句一句可以开口的话。</p>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#library">句子库</a>
+          <a href="#how">怎么学</a>
+          <a href="#top">回到顶部</a>
+        </div>
+      </div>
+      <div class="shell footer-bottom">
+        <p>纯静态页面 · 无账号 · 进度只保存在本机</p>
+        <p class="mono">SPEAK / LISTEN / REPEAT</p>
+      </div>
+    </footer>
+
+    <dialog class="settings-dialog" id="settingsDialog" aria-labelledby="settingsTitle">
+      <div class="dialog-frame">
+        <div class="dialog-head">
+          <div>
+            <p class="dialog-kicker">PRONUNCIATION</p>
+            <h2 id="settingsTitle">发音设置</h2>
+          </div>
+          <button class="dialog-close" id="settingsClose" type="button" aria-label="关闭发音设置">
+            <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+          </button>
+        </div>
+
+        <div class="dialog-body">
+          <div class="setting-field">
+            <label for="voiceSelect">英语音色</label>
+            <div class="select-wrap">
+              <select id="voiceSelect">
+                <option value="">系统默认英语音色</option>
+              </select>
+            </div>
+            <p class="field-note" id="voiceNote">正在读取系统音色…</p>
+          </div>
+
+          <div class="setting-field">
+            <div class="range-head">
+              <label for="rateRange">整句语速</label>
+              <output id="rateOutput" for="rateRange">0.9×</output>
+            </div>
+            <input id="rateRange" type="range" min="0.6" max="1.2" step="0.05" value="0.9" />
+            <div class="range-scale" aria-hidden="true"><span>慢</span><span>正常</span><span>快</span></div>
+          </div>
+
+          <div class="setting-field">
+            <span class="field-label">试听</span>
+            <div class="test-row">
+              <button class="secondary-button" id="testWord" type="button">
+                <svg class="icon" aria-hidden="true"><use href="#i-volume" /></svg>
+                单词 hello
+              </button>
+              <button class="secondary-button" id="testSentence" type="button">
+                <svg class="icon" aria-hidden="true"><use href="#i-play" /></svg>
+                句子试听
+              </button>
+            </div>
+          </div>
+
+          <div class="speech-note">
+            <svg class="icon" aria-hidden="true"><use href="#i-volume" /></svg>
+            <p>
+              如果点读没有声音，请先确认系统音量，并在浏览器地址栏允许本站播放声音。Chrome、Edge
+              和 Safari 都支持英语语音合成；部分 Linux 系统需要额外安装英语音色。
+            </p>
+          </div>
+        </div>
+
+        <div class="dialog-foot">
+          <span>设置会自动保存在本机</span>
+          <button class="primary-button" id="settingsDone" type="button">开始学习</button>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="speech-dock" id="speechDock" hidden>
+      <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="speech-dock-copy">
+        <small id="speechKind">正在发音</small>
+        <strong id="speechText"></strong>
+      </div>
+      <button class="speech-stop" id="speechStop" type="button" aria-label="停止发音">
+        <svg class="icon" aria-hidden="true"><use href="#i-stop" /></svg>
+        停止
+      </button>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <noscript>
+      <div class="noscript">句子库、发音和学习进度需要启用 JavaScript。</div>
+    </noscript>
+
+    <script src="assets/data.js" defer></script>
+    <script src="assets/app.js" defer></script>
+  </body>
+</html>
